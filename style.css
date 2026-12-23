@@ -32,8 +32,12 @@ p{
     border-width: 4px;
     border-color: black;
     border-radius: 20px;
-    height: min(94vw,400px);
-    width: min(94vw, 380px);
+    height: fit-content;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    width: min(70vw);
     background-color:rgb(2, 2, 34);
     padding: 20;
     margin-left: auto; 
