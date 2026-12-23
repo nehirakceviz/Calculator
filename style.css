@@ -1,3 +1,7 @@
+*{
+    touch-action: manipulation;
+}
+
 body {
     background:linear-gradient(to left, rgb(152, 152, 207),rgb(105, 185, 135));
 
