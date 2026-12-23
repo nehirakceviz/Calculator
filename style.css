@@ -37,7 +37,7 @@ p{
     padding-top: 5px;
     padding-left: 5px;
     padding-right: 5px;
-    width: min(70vw);
+    width: fit-content;
     background-color:rgb(2, 2, 34);
     padding: 20;
     margin-left: auto; 
