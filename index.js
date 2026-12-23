@@ -30,6 +30,6 @@ function percentage(){
     girilen+= '%';
     display.textContent = girilen || '0';
 }
-addEventListener("dblclick")
-event.preventDefault()
+document.addEventListener("dblclick", function(event) {
+event.preventDefault(); });
 event.stopPropagation()
