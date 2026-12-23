@@ -49,12 +49,13 @@ button{
     background-color: blanchedalmond;
     color: darkblue;
     padding: 17px;
-    margin: 22px;
+    margin: 6px;
     border: 1px solid;
     border-color: rgb(100, 85, 64);
     border-width: 1.px;
     font-size: 25px;
     border-radius: 10px;
+    width: calc(25% - 16px);
 }
 #display{
     background-color: rgb(232, 216, 192);
