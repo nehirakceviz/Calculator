@@ -7,7 +7,10 @@
 welcome
         </title>
 <link rel="stylesheet" href="style.css"> 
-    </head>
+   <link rel="mani" href="manifest.json">
+   <meta name="theme-color" content="#000000">
+   <link rel="apple-touch-icon" href="icon-192.png">
+</head>
 <body >
         <h1>CALCULATOR</h1>
         <p>Welcome To Our Calculator!</p>
@@ -46,6 +49,15 @@ welcome
   <script src="index.js"></script>
   <blockquote>Created and designed by Nehir Akceviz.</blockquote>
   <blockquote>Date:2026.11.26</blockquote>
+
+<script>
+if ('serviceWorker' in navigator){
+    navigator.serviceWorker.register('service-worker.js');
+
+}
+
+</script>
+
 </body>
 </html>
 
